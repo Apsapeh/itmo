@@ -1,0 +1,7 @@
+impl/
+output/
+__pycache__/
+*.vcd
+*.out
+*.gprj.user
+*tmp.v
