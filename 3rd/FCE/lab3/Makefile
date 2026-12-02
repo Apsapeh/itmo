@@ -11,8 +11,8 @@ calc:
 mul:
 	$(call run_test,mul,src/mul.sv)
 
-add:
-	$(call run_test,add,src/add.sv src/half_adder.sv src/full_adder.sv)
+add_pipe:
+	$(call run_test,add_pipe,src/add_pipe.sv src/half_adder.sv src/full_adder.sv)
 
 sqrt:
 	$(call run_test,sqrt,src/sqrt.sv)
@@ -37,9 +37,9 @@ define run_test
 	@cd $(BUILD_DIR) && $(VVP) $(1)
 endef
 
-.PHONY: mul add sqrt cbrt uart_tx uart_rx uart_tx_rx
+.PHONY: mul add_pipe sqrt cbrt uart_tx uart_rx uart_tx_rx
 
-all: calc mul add sqrt uart_tx uart_rx uart_tx_rx cbrt
+all: calc mul add_pipe sqrt uart_tx uart_rx uart_tx_rx cbrt
 
 upload:
 	$(OPENFGPALOADER) $(BITSTREAM) 
