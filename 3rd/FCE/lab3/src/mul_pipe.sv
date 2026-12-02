@@ -43,7 +43,7 @@ module mul_pipe #(
                     res_next = res_p[i];
             end
 
-            always_ff @(clk_i) begin
+            always_ff @(posedge clk_i) begin
                 if (~rst_n_i) begin
                     a_p[i+1] <= '0;
                     b_p[i+1] <= '0;

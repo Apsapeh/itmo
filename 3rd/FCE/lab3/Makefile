@@ -5,8 +5,8 @@ BUILD_DIR      := impl
 
 BITSTREAM      := impl/pnr/lab2.fs
 
-calc:
-	$(call run_test,calc,src/calc.sv src/mul.sv src/add.sv src/half_adder.sv src/full_adder.sv src/sqrt.sv src/cbrt.sv)
+calc_pipe:
+	$(call run_test,calc_pipe,src/calc_pipe.sv src/mul_pipe.sv src/add_pipe.sv src/half_adder.sv src/full_adder.sv src/sqrt_pipe.sv src/cbrt_pipe.sv)
 
 mul_pipe:
 	$(call run_test,mul_pipe,src/mul_pipe.sv)
@@ -17,8 +17,8 @@ add_pipe:
 sqrt_pipe:
 	$(call run_test,sqrt_pipe,src/sqrt_pipe.sv)
 
-cbrt:
-	$(call run_test,cbrt,src/cbrt.sv src/mul.sv)
+cbrt_pipe:
+	$(call run_test,cbrt_pipe,src/cbrt_pipe.sv src/mul_pipe.sv)
 
 uart_tx:
 	$(call run_test,uart_tx,src/uart_tx.sv)
@@ -37,9 +37,9 @@ define run_test
 	@cd $(BUILD_DIR) && $(VVP) $(1)
 endef
 
-.PHONY: mul_pipe add_pipe sqrt_pipe cbrt uart_tx uart_rx uart_tx_rx
+.PHONY: calc_pipe mul_pipe add_pipe sqrt_pipe cbrt_pipe uart_tx uart_rx uart_tx_rx
 
-all: calc mul_pipe add_pipe sqrt_pipe uart_tx uart_rx uart_tx_rx cbrt
+all: calc_pipe mul_pipe add_pipe sqrt_pipe cbrt_pipe uart_tx uart_rx uart_tx_rx
 
 upload:
 	$(OPENFGPALOADER) $(BITSTREAM) 
