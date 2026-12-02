@@ -8,8 +8,8 @@ BITSTREAM      := impl/pnr/lab2.fs
 calc:
 	$(call run_test,calc,src/calc.sv src/mul.sv src/add.sv src/half_adder.sv src/full_adder.sv src/sqrt.sv src/cbrt.sv)
 
-mul:
-	$(call run_test,mul,src/mul.sv)
+mul_pipe:
+	$(call run_test,mul_pipe,src/mul_pipe.sv)
 
 add_pipe:
 	$(call run_test,add_pipe,src/add_pipe.sv src/half_adder.sv src/full_adder.sv)
@@ -37,9 +37,9 @@ define run_test
 	@cd $(BUILD_DIR) && $(VVP) $(1)
 endef
 
-.PHONY: mul add_pipe sqrt cbrt uart_tx uart_rx uart_tx_rx
+.PHONY: mul_pipe add_pipe sqrt cbrt uart_tx uart_rx uart_tx_rx
 
-all: calc mul add_pipe sqrt uart_tx uart_rx uart_tx_rx cbrt
+all: calc mul_pipe add_pipe sqrt uart_tx uart_rx uart_tx_rx cbrt
 
 upload:
 	$(OPENFGPALOADER) $(BITSTREAM) 
