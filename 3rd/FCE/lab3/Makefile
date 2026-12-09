@@ -3,7 +3,7 @@ VVP            := vvp
 OPENFGPALOADER := openFPGALoader -b tangprimer20k
 BUILD_DIR      := impl
 
-BITSTREAM      := impl/pnr/lab2.fs
+BITSTREAM      := impl/pnr/lab3.fs
 
 calc_pipe:
 	$(call run_test,calc_pipe,src/calc_pipe.sv src/mul_pipe.sv src/add_pipe.sv src/half_adder.sv src/full_adder.sv src/sqrt_pipe.sv src/cbrt_pipe.sv)
