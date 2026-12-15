@@ -1,0 +1,22 @@
+<?xml version="1" encoding="UTF-8"?>
+<!DOCTYPE gowin-fpga-project>
+<Project>
+    <Template>FPGA</Template>
+    <Version>5</Version>
+    <Device name="GW2A-18C" pn="GW2A-LV18PG256C8/I7">gw2a18c-011</Device>
+    <FileList>
+        <File path="src/add_pipe.sv" type="file.verilog" enable="1"/>
+        <File path="src/bram.sv" type="file.verilog" enable="1"/>
+        <File path="src/calc_pipe.sv" type="file.verilog" enable="1"/>
+        <File path="src/cbrt_pipe.sv" type="file.verilog" enable="1"/>
+        <File path="src/full_adder.sv" type="file.verilog" enable="1"/>
+        <File path="src/half_adder.sv" type="file.verilog" enable="1"/>
+        <File path="src/mul_pipe.sv" type="file.verilog" enable="1"/>
+        <File path="src/sqrt_pipe.sv" type="file.verilog" enable="1"/>
+        <File path="src/top.sv" type="file.verilog" enable="1"/>
+        <File path="src/uart_rx.sv" type="file.verilog" enable="1"/>
+        <File path="src/uart_tx.sv" type="file.verilog" enable="1"/>
+        <File path="src/lab2.cst" type="file.cst" enable="1"/>
+        <File path="src/lab2.sdc" type="file.sdc" enable="1"/>
+    </FileList>
+</Project>
