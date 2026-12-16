@@ -5,6 +5,30 @@
     <Version>5</Version>
     <Device name="GW2A-18C" pn="GW2A-LV18PG256C8/I7">gw2a18c-011</Device>
     <FileList>
+        <File path="src/bus.sv" type="file.verilog" enable="1"/>
+        <File path="src/bus_interconnect.sv" type="file.verilog" enable="1"/>
+        <File path="src/bus_master.sv" type="file.verilog" enable="1"/>
+        <File path="src/bus_slave.sv" type="file.verilog" enable="1"/>
+        <File path="src/calc/add.sv" type="file.verilog" enable="1"/>
+        <File path="src/calc/calc.sv" type="file.verilog" enable="1"/>
+        <File path="src/calc/cbrt.sv" type="file.verilog" enable="1"/>
+        <File path="src/calc/mul.sv" type="file.verilog" enable="1"/>
+        <File path="src/calc/sqrt.sv" type="file.verilog" enable="1"/>
+        <File path="src/calc_pipeline/add_pipe.sv" type="file.verilog" enable="1"/>
+        <File path="src/calc_pipeline/calc_pipe.sv" type="file.verilog" enable="1"/>
+        <File path="src/calc_pipeline/cbrt_pipe.sv" type="file.verilog" enable="1"/>
+        <File path="src/calc_pipeline/mul_pipe.sv" type="file.verilog" enable="1"/>
+        <File path="src/calc_pipeline/sqrt_pipe.sv" type="file.verilog" enable="1"/>
+        <File path="src/full_adder.sv" type="file.verilog" enable="1"/>
+        <File path="src/half_adder.sv" type="file.verilog" enable="1"/>
+        <File path="src/mux/mux2_assign.v" type="file.verilog" enable="1"/>
+        <File path="src/mux/mux2_n.v" type="file.verilog" enable="1"/>
+        <File path="src/top.sv" type="file.verilog" enable="1"/>
+        <File path="src/uart/uart_rx.sv" type="file.verilog" enable="1"/>
+        <File path="src/uart/uart_tx.sv" type="file.verilog" enable="1"/>
+        <File path="src/wrappers/calc_pipe_wrapper.sv" type="file.verilog" enable="1"/>
+        <File path="src/wrappers/calc_wrapper.sv" type="file.verilog" enable="1"/>
+        <File path="src/wrappers/mux_wrapper.sv" type="file.verilog" enable="1"/>
         <File path="src/lab4.cst" type="file.cst" enable="1"/>
         <File path="src/lab4.sdc" type="file.sdc" enable="1"/>
     </FileList>

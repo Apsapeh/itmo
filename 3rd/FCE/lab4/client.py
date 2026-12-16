@@ -44,7 +44,7 @@ def send_pressed():
         answer_var.set("BAD VALUE")
         return
 
-    resp = test.uart_fpga(a, b, fpga_ser)
+    resp = test.run_calc_pipe(fpga_ser, a, b)
     answer_var.set(str(resp))
 
 if __name__ == "__main__":
