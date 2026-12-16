@@ -29,6 +29,11 @@ uart_rx:
 uart_tx_rx:
 	$(call run_test,uart_tx_rx,src/uart_rx.sv src/uart_tx.sv)
 
+WRAPPER_SRCS   := $(wildcard src/*.sv src/*/*.sv src/*/*.v)
+
+wrappers:
+	$(call run_test,wrappers,$(WRAPPER_SRCS))
+
 define run_test
 	@mkdir -p $(BUILD_DIR)
 	@echo "=== Building $(1) ==="
@@ -37,9 +42,9 @@ define run_test
 	@cd $(BUILD_DIR) && $(VVP) $(1)
 endef
 
-.PHONY: calc_pipe mul_pipe add_pipe sqrt_pipe cbrt_pipe uart_tx uart_rx uart_tx_rx
+.PHONY: calc_pipe mul_pipe add_pipe sqrt_pipe cbrt_pipe uart_tx uart_rx uart_tx_rx wrappers
 
-all: calc_pipe mul_pipe add_pipe sqrt_pipe cbrt_pipe uart_tx uart_rx uart_tx_rx
+all: calc_pipe mul_pipe add_pipe sqrt_pipe cbrt_pipe uart_tx uart_rx uart_tx_rx wrappers
 
 upload:
 	$(OPENFGPALOADER) $(BITSTREAM) 
