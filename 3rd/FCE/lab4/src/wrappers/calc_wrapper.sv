@@ -8,7 +8,7 @@ module calc_wrapper (
     output  logic   [31:0]      rdata_o
 );
     /* ===> Devices <=== */
-    logic [2:0]  slave_reg_addr_i;
+    logic [2:0]         slave_reg_addr_i;
     logic               slave_reg_we_i;
     logic [31:0]        slave_reg_wdata_i;    
     logic [31:0]        slave_reg_rdata_o;    
