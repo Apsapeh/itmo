@@ -49,14 +49,8 @@ module bus_interconnect (
     );
 
     /* ===> Interconnect <=== */
-    logic [2:0] dev_idx, dev_idx_next;
-    assign dev_idx_next = addr_i[7:5];
-    always_ff @(posedge clk_i) begin
-        if (~rst_n_i) 
-            dev_idx <= '0;
-        else if (valid_i)
-            dev_idx <= dev_idx_next;
-    end
+    logic [2:0] dev_idx;
+    assign dev_idx = addr_i[7:5];
 
     always_comb begin
         mux_valid       = '0;
