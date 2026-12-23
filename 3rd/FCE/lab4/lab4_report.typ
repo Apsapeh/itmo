@@ -4,7 +4,7 @@
 // Скриншоты симуляции: положить в images/ и поставить have-shots = true.
 // Листинги модулей (приложение А): with-listings = true.
 
-#let have-shots = false
+#let have-shots = true
 #let with-listings = true
 
 #let todo(body) = text(fill: red, weight: "bold")[\[#body\]]
@@ -378,10 +378,9 @@ bus_tb PASSED! (mux 12 vec, calc 12 vec, calc_pipe 12 vec)
 tb/bus_tb.sv:248: $finish called at 30390000 (1ps)
 ```
 
-/*
-#shot("images/wave_write.png", [Запись в регистр `A` вычислителя: `valid_o` в такте Т1, фиксация данных ведомым по фронту Т2])
-#shot("images/wave_read.png", [Чтение `RESULT`: `valid_o` в Т1, защёлкивание `rdata` ведомым в Т2, выборка мастером в Т3])
-*/
+#shot("images/write.png", [Запись в регистр `A` вычислителя])
+#shot("images/read.png", [Чтение `RESULT`])
+
 // ---------------- 6. Синтез ----------------
 = Результаты синтеза, размещения и проверки на отладочной плате
 
